@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>앰플레이그라운드 홍대입구 캠페인 결과</title>
+<style>
+  :root {
+    --bg: #f7f6f3;
+    --surface: #ffffff;
+    --surface2: #f0efeb;
+    --border: #e3e1dc;
+    --fg: #1a1916;
+    --fg2: #5c5a55;
+    --fg3: #9a9893;
+    --accent: #2a6ec8;
+    --green: #2a8a55;
+    --orange: #c8622a;
+    font-variant-numeric: tabular-nums;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513; --surface: #201e1b; --surface2: #2a2824;
+      --border: #383530; --fg: #f0ede8; --fg2: #a5a29c; --fg3: #68665f;
+      --accent: #5b96e8; --green: #45b374; --orange: #e8855b;
+      color-scheme: dark;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--fg);
+    font-family: 'Apple SD Gothic Neo', -apple-system, BlinkMacSystemFont, 'Noto Sans KR', sans-serif;
+    margin: 0;
+  }
+  .page {
+    max-width: 640px; margin: 0 auto;
+    padding: 32px 16px 48px;
+  }
+  .title { font-size: 20px; font-weight: 700; margin: 0 0 2px; }
+  .subtitle { font-size: 13px; color: var(--fg3); margin-bottom: 24px; }
+
+  .table-wrap {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; overflow: hidden;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  thead tr { background: var(--surface2); border-bottom: 1px solid var(--border); }
+  thead th {
+    padding: 10px 14px; text-align: left;
+    font-size: 11px; font-weight: 600; letter-spacing: 0.05em;
+    text-transform: uppercase; color: var(--fg3); white-space: nowrap;
+  }
+  thead th.r { text-align: right; }
+  tbody tr { border-bottom: 1px solid var(--border); }
+  tbody tr:last-child { border-bottom: none; }
+  td { padding: 14px; vertical-align: middle; }
+  td.r { text-align: right; }
+
+  .name { font-weight: 600; color: var(--fg); display: block; }
+  .ig-link {
+    display: inline-block; font-size: 11px; color: var(--accent);
+    text-decoration: none; margin-top: 3px; opacity: 0.8;
+  }
+  .ig-link:hover { opacity: 1; }
+
+  .val { font-weight: 600; }
+  .unit { font-size: 11px; color: var(--fg3); margin-left: 2px; }
+
+  .chip {
+    display: inline-block; font-size: 12px; font-weight: 700;
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .chip-green { background: rgba(42,138,85,0.12); color: var(--green); }
+  .chip-blue  { background: rgba(42,110,200,0.12); color: var(--accent); }
+  .chip-orange{ background: rgba(200,98,42,0.12);  color: var(--orange); }
+
+  .summary {
+    display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;
+  }
+  .summary-card {
+    flex: 1; min-width: 120px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px 16px;
+  }
+  .summary-card .label { font-size: 11px; color: var(--fg3); margin-bottom: 4px; }
+  .summary-card .big { font-size: 22px; font-weight: 700; }
+  .summary-card .sub { font-size: 11px; color: var(--fg3); margin-top: 2px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1 class="title">앰플레이그라운드 서울(홍대입구)</h1>
+  <div class="subtitle">2026년 12월 · 캠페인 결과</div>
+
+  <div class="summary">
+    <div class="summary-card">
+      <div class="label">총 단가</div>
+      <div class="big">130<span style="font-size:14px;font-weight:400">만</span></div>
+      <div class="sub">3명 합산</div>
+    </div>
+    <div class="summary-card">
+      <div class="label">평균 CPV</div>
+      <div class="big">5.4<span style="font-size:14px;font-weight:400">원</span></div>
+      <div class="sub">조회 1회당 비용</div>
+    </div>
+    <div class="summary-card">
+      <div class="label">평균 평균조회수</div>
+      <div class="big">8.6<span style="font-size:14px;font-weight:400">만</span></div>
+      <div class="sub">(28.7K · 80.8K · 147.8K)</div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>아이디</th>
+          <th class="r">단가</th>
+          <th class="r">평균조회수</th>
+          <th class="r">CPV</th>
+          <th class="r">저장공유단가</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <span class="name">foodieztime</span>
+            <a class="ig-link" href="https://www.instagram.com/foodieztime/" target="_blank">Instagram ↗</a>
+          </td>
+          <td class="r"><span class="val">150,000</span><span class="unit">원</span></td>
+          <td class="r"><span class="val">28,652</span></td>
+          <td class="r"><span class="chip chip-orange">5.2원</span></td>
+          <td class="r"><span class="val">416.9</span><span class="unit">원</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="name">jello_haa</span>
+            <a class="ig-link" href="https://www.instagram.com/jello_haa/reels/" target="_blank">Instagram ↗</a>
+          </td>
+          <td class="r"><span class="val">600,000</span><span class="unit">원</span></td>
+          <td class="r"><span class="val">80,769</span></td>
+          <td class="r"><span class="chip chip-orange">7.4원</span></td>
+          <td class="r"><span class="val">237.7</span><span class="unit">원</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="name">foodie_log_</span>
+            <a class="ig-link" href="https://www.instagram.com/foodie_log_/reels/" target="_blank">Instagram ↗</a>
+          </td>
+          <td class="r"><span class="val">550,000</span><span class="unit">원</span></td>
+          <td class="r"><span class="val">147,802</span></td>
+          <td class="r"><span class="chip chip-green">3.7원</span></td>
+          <td class="r"><span class="val">800</span><span class="unit">원</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>
